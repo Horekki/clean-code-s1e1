@@ -10,10 +10,10 @@
   display: block;
   text-align: right;
 }
-.header img {
+.header__image {
   width: 100%;
 }
-.header .more-info {
+.header__link {
   font-family: fantasy, cursive;
 }
 
@@ -28,31 +28,31 @@
   width: 500px;
   margin: 0 auto 0;
 }
-.task-text {
+.task-form__input {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
-.task-row-wrapper {
+.task-form__wrapper {
   display: flex;
 }
 .task-list {
   margin: 0;
   padding: 0px;
 }
-.task-item, 
-.section-title {
+.task-list__item, 
+.task-section__title {
   list-style: none;
 }
-.task-text, 
-.add-btn, 
-.edit-btn, 
-.delete-btn {
+.task-form__input, 
+.task-list__label, 
+.task-list__input, 
+.task-form__button, 
+.task-list__button {
   outline: none;
 }
-.add-btn, 
-.edit-btn, 
-.delete-btn {
+.task-form__button, 
+.task-list__button {
   background: none;
   border: 0px;
   color: #888;
@@ -61,14 +61,13 @@
   font-family: Lato, sans-serif;
   cursor: pointer;
 }
-.add-btn:hover, 
-.edit-btn:hover, 
-.delete-btn:hover {
+.task-form__button:hover, 
+.task-list__button:hover {
   color: #3a3a3a;
 }
 /* Heading */
-h3,
-label[for="task-input-field"] {
+.task-section__title,
+.task-form__label {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -94,16 +93,16 @@ input[type="text"]:focus {
 }
 
 /* New Task */
-label[for="task-input-field"] {
+.task-form__label {
   display: block;
   margin: 0 0 20px;
 }
-input#task-input-field {
+#task-input-field {
   width: 318px;
 }
 
 /* Task list */
-.task-item {
+.task-list__item {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
@@ -111,47 +110,47 @@ input#task-input-field {
   justify-content: space-between;
   align-items: center;
 }
-.task-item > * {
+.task-list__item > * {
   vertical-align: middle;
 }
 
-.task-item > input[type="checkbox"] {
+.task-list__checkbox {
   margin: 0 10px;
 }
-.task-item > label {
+.task-list__label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
-.task-item > input[type="text"] {
+.task-list__input {
   width: 226px;
 }
-button.delete-btn img {
+.task-list__icon {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
-button.delete-btn img:hover {
+.task-list__icon:hover {
   transform: rotateZ(0);
 }
 
 /* Completed */
-#completed-tasks .task-text {
+#completed-tasks .task-list__label {
   text-decoration: line-through;
   color: #888;
 }
 
 /* Edit Task */
-.task-list .task-item input[type=text] {
+.task-list__input {
   display: none;
 }
 
-.task-list .task-item.edit-mode input[type=text] {
+.task-list__item_edit .task-list__input {
   display: inline-block;
   width: 224px;
 }
 
-.task-list .task-item.edit-mode label {
+.task-list__item_edit .task-list__label {
   display: none;
 }
