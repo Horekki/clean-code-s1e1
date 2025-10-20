@@ -6,52 +6,57 @@
   <link rel="stylesheet" href="style.css" media="screen" charset="utf-8">
 </head>
 <body class="page">
-  <div class="header">
+  <header class="header">
     <img src="./eisenhower-matrix.jpg">
     <a class="more-info" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
-  </div>
-  <div class="main-container">
-    <p id="task-input-section">
+  </header>
+  <main class="main-container">
+    <form id="task-input-section">
       <label for="task-input-field">Add Item</label>
       <div class="task-row-wrapper">
         <input id="task-input-field"class="task-text" type="text">
-        <button class="add-btn">Add</button>
+        <button type="button" class="add-btn">Add</button>
       </div>
-    </p>
-    <h3 class="section-title">Todo</h3>
-    <ul id="incomplete-tasks" class="task-list">
-      <li class="task-item">
-        <input type="checkbox">
-        <label class="task-text">Pay Bills</label>
-        <input type="text" class="task-text">
-        <button class="edit-btn">Edit</button>
-        <button class="delete-btn">
-          <img src="./remove.svg">
-        </button>
-      </li>
-      <li class="edit-mode task-item">
-        <input type="checkbox">
-        <label class="task-text">Go Shopping</label>
-        <input type="text" value="Go Shopping" class="task-text">
-        <button class="edit-btn">Save</button>
-        <button class="delete-btn">
-          <img src="./remove.svg">
-        </button>
-      </li>
-    </ul>
-    <h3 class="section-title">Completed</h3>
-    <ul id="completed-tasks" class="task-list">
-      <li class="task-item">
-        <input type="checkbox" checked>
-        <label class="task-text">See the Doctor</label>
-        <input type="text" class="task-text">
-        <button class="edit-btn">Edit</button>
-        <button class="delete-btn">
-          <img src="./remove.svg">
-        </button>
-      </li>
-    </ul>
-  </div>
+    </form>
+    <section>
+      <h3 class="section-title">Todo</h3>
+      <ul id="incomplete-tasks" class="task-list">
+        <li class="task-item">
+          <input type="checkbox">
+          <label class="task-text">Pay Bills</label>
+          <input type="text" class="task-text">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">
+            <img src="./remove.svg">
+          </button>
+        </li>
+        <li class="edit-mode task-item">
+          <input type="checkbox">
+          <label class="task-text">Go Shopping</label>
+          <input type="text" value="Go Shopping" class="task-text">
+          <button class="edit-btn">Save</button>
+          <button class="delete-btn">
+            <img src="./remove.svg">
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Completed</h3>
+      <ul id="completed-tasks" class="task-list">
+        <li class="task-item">
+          <input type="checkbox" checked>
+          <label class="task-text">See the Doctor</label>
+          <input type="text" class="task-text">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">
+            <img src="./remove.svg">
+          </button>
+        </li>
+      </ul>
+    </section>
+  </main>
   <script src="app.js"></script>
 </body>
 </html>
