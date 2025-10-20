@@ -22,6 +22,7 @@
     text-align: center;
   }
 }
+
 .main-container {
   display: block;
   width: 500px;
@@ -115,7 +116,7 @@ input#task-input-field {
   font-size: 18px;
   width: 226px;
 }
-.task-item >    input[type="text"] {
+.task-item > input[type="text"] {
   width: 226px
 }
 button.delete-btn img {
