@@ -40,13 +40,19 @@
   margin: 0;
   padding: 0px;
 }
-.task-item, .section-title {
+.task-item, 
+.section-title {
   list-style: none;
 }
-.task-text, .add-btn, .edit-btn, .delete-btn {
+.task-text, 
+.add-btn, 
+.edit-btn, 
+.delete-btn {
   outline: none;
 }
-.add-btn, .edit-btn, .delete-btn {
+.add-btn, 
+.edit-btn, 
+.delete-btn {
   background: none;
   border: 0px;
   color: #888;
@@ -55,7 +61,9 @@
   font-family: Lato, sans-serif;
   cursor: pointer;
 }
-.add-btn:hover, .edit-btn:hover, .delete-btn:hover {
+.add-btn:hover, 
+.edit-btn:hover, 
+.delete-btn:hover {
   color: #3a3a3a;
 }
 /* Heading */
